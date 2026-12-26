@@ -1,0 +1,20 @@
+# Core LangChain / Agentic AI
+langchain
+langchain-core
+langgraph
+langchain-openai
+
+# Tools: Tavily search + BeautifulSoup web-page parsing
+langchain-tavily
+tavily-python
+beautifulsoup4
+requests
+lxml
+
+# Environment configuration and data validation
+python-dotenv
+pydantic
+
+# FastAPI backend (if exposing the agents through an API)
+fastapi
+uvicorn[standard]
